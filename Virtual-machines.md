@@ -5,7 +5,7 @@ There are two types of VM here:
 * work VM.
 
 ## Work VM
-Every user has it's personal work VM. On user's login server starts his/her personal VM.
+Every user has his/her personal work VM. On user's login server starts his/her personal VM.
 Server creates this VM when user logs in for the first time.
 Server creates a difference disk file form template defined earlier(in [VM directory](https://github.com/Szredor/moonlight-multissesion/wiki/VM-directory)) and adds VM to libvirt database.
 Lack of this VM isn't critical, server should first try to create it quickly and on failure will run normally.
