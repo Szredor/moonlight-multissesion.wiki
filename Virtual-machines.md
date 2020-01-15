@@ -1,5 +1,3 @@
-# Virtual machines
-
 There are two types of VM here:
 * gaming VM,
 * work VM.
