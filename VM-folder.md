@@ -1,5 +1,3 @@
-# VM folder
-
 Server software should has access to a folder of given structure.
 This folder contains templates for new VMs, disks images (and potentially more).
 
