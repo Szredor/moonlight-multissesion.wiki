@@ -1,5 +1,3 @@
-# Raspberry PI Client
-
 This page contains advice from my observations during client configuration on Raspberry PI 3B.
 Points below are subjective.
 
